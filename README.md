@@ -52,6 +52,22 @@ Pro открывает полное удалённое управление:
 
 ---
 
+## 📸 Скриншоты приложения
+
+Посмотрите, как выглядят основные разделы OMODA C7 Control.
+
+<table>
+<tr>
+<td align="center"><b>Главная — состояние автомобиля</b><br><img src="assets/screenshots/dashboard-home.webp" alt="Главная: состояние автомобиля и быстрые действия" width="260"></td>
+<td align="center"><b>Климат и комфорт</b><br><img src="assets/screenshots/dashboard-climate.webp" alt="Управление климатом, подогревом и вентиляцией сидений" width="260"></td>
+</tr>
+<tr>
+<td align="center"><b>GPS и диагностика</b><br><img src="assets/screenshots/dashboard-gps-telemetry.webp" alt="GPS-карта и параметры телеметрии автомобиля" width="260"></td>
+<td align="center"><b>Автоматизация по расписанию</b><br><img src="assets/screenshots/dashboard-auto-schedule.webp" alt="Настройка расписания утреннего прогрева автомобиля" width="260"></td>
+</tr>
+</table>
+
+
 ## 📲 Установка и первый запуск
 
 1. Скачайте файл **OMODA_C7_Control.apk** из раздела [Releases](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases).
