@@ -1,8 +1,8 @@
 # 🚘 OMODA C7 Control
 
-**Актуальная версия: 1.4.0**
+**Актуальная версия: 1.4.1**
 
-[⬇️ Скачать OMODA C7 Control 1.4.0 (APK)](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases/download/v1.4.0/Control.1.4.0.apk) · [Все релизы](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases) · [Все релизы](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases)
+[⬇️ Скачать OMODA C7 Control 1.4.1 (APK)](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases/download/v1.4.1/Control.1.4.1.apk) · [Все релизы](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases) · [Все релизы](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases)
 
 **OMODA C7 Control** — Android-приложение для мониторинга телематики и удалённого управления автомобилем **OMODA C7** через официальную учётную запись **OMODA & JAECOO**.
 
@@ -10,7 +10,15 @@
 
 ---
 
-## 🆕 Что нового в версии 1.4.0
+## 🆕 Что нового в версии 1.4.1
+
+### 🎁 Пробный Pro на 3 дня
+- Добавлена поддержка временной Pro-лицензии сроком **3 дня**.
+- Временный ключ привязывается к VIN и проверяется офлайн по цифровой подписи ECDSA.
+- В окне активации можно вставить ключ формата `TMP1...`.
+- Приложение показывает дату окончания пробного доступа; после истечения срока Pro-функции блокируются.
+
+## 📚 Что нового в версии 1.4.0
 
 ### 🔧 Умный расчёт сервисного обслуживания
 - При отметке пройденного ТО можно указать фактический пробег и дату обслуживания.
