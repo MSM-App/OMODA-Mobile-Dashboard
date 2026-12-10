@@ -1,14 +1,25 @@
 # 🚘 OMODA C7 Control
 
-**Актуальная версия: 1.4.1**
+**Актуальная версия: 1.4.2**
 
-[⬇️ Скачать OMODA C7 Control 1.4.1 (APK)](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases/download/v1.4.1/Control.1.4.1.apk) · [Все релизы](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases) · [Все релизы](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases)
+[⬇️ Скачать OMODA C7 Control 1.4.2 (APK)](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases/download/v1.4.2/Control.1.4.2.apk) · [Все релизы](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases) · [Все релизы](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases)
 
 **OMODA C7 Control** — Android-приложение для мониторинга телематики и удалённого управления автомобилем **OMODA C7** через официальную учётную запись **OMODA & JAECOO**.
 
 Приложение распространяется в виде готового установочного APK. **Исходный код в этом репозитории не публикуется.**
 
 ---
+
+## 🆕 Что нового в версии 1.4.2
+
+### 🛰 Пробуждение автомобиля и получение GPS-координат
+- Запрос queryVehicleLocation теперь проходит через ControlCoordinator и проверку PIN-кода.
+- Сохранённый PIN из раздела «Авто» подставляется автоматически; если PIN не сохранён, приложение запрашивает его перед отправкой команды.
+- Запрос отправляется с реальным taskId, чтобы автомобиль корректно просыпался перед выдачей координат.
+- Ожидание пробуждения автомобиля — до **25 секунд**; последние полученные координаты сохраняются.
+
+### 📄 Окно соглашения
+- Исправлена кнопка **«Отказаться»**: высота текста соглашения ограничена 52% экрана, поэтому обе кнопки остаются видимыми.
 
 ## 🆕 Что нового в версии 1.4.1
 
