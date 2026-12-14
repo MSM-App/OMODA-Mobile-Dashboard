@@ -1,8 +1,8 @@
 # 🚘 OMODA C7 Control
 
-**Актуальная версия: 1.5.3**
+**Актуальная версия: 1.5.8**
 
-[⬇️ Скачать OMODA C7 Control 1.5.3 (APK)](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases/download/v1.5.3/Control.1.5.3.apk) · [Все релизы](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases)
+[⬇️ Скачать OMODA C7 Control 1.5.8 (APK)](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases/download/v1.5.8/Control.1.5.8.apk) · [Страница релиза](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases/latest)
 
 **OMODA C7 Control** — Android-приложение для мониторинга телематики и удалённого управления автомобилем **OMODA C7** через официальную учётную запись **OMODA & JAECOO**.
 
@@ -10,7 +10,17 @@
 
 ---
 
-## 🆕 Что нового в версии 1.5.3
+## 🆕 Что нового в версии 1.5.8
+
+### 🔐 Вход в аккаунт
+- Исправлен чёрный или пустой экран при авторизации в аккаунте O&J.
+- Улучшена обработка переадресации на официальных сайтах авторизации.
+
+### 📱 Интерфейс
+- Вся плашка «Версия Lite • Открыть все функции» теперь нажимается.
+- Увеличена кнопка PRO.
+
+## 📚 Что нового в версии 1.5.3
 
 ### 🆓 Бесплатная версия
 На главном экране теперь доступны все основные кнопки управления автомобилем:
@@ -329,7 +339,7 @@
 
 ## 📲 Установка и первый запуск
 
-1. Скачайте **Control.1.5.3.apk** по ссылке в начале страницы или из раздела [Releases](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases).
+1. Скачайте **Control.1.5.8.apk** по ссылке в начале страницы или из раздела [Releases](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases).
 2. Установите APK на Android-смартфон. При необходимости разрешите установку приложений из выбранного источника.
 3. Откройте приложение и нажмите **«Войти O&J»**.
 4. Авторизуйтесь с помощью учётной записи официального приложения **OMODA & JAECOO**.
@@ -370,7 +380,7 @@
 
 В репозитории публикуются только готовые APK-файлы в разделе **Releases**. Исходный код, папки разработки и инструменты выпуска лицензий здесь не размещаются.
 
-**[Все версии и история обновлений — GitHub Releases](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases)**
+**[Актуальная версия — GitHub Releases](https://github.com/MSM-App/OMODA-Mobile-Dashboard/releases)**
 
 ## Telegram — Mobile Dashboard
 
